@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0c">
+    <title>Todo — Azi, cu sens</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#main" aria-label="Todo, pagina principală"><span class="brand-mark" aria-hidden="true">✓</span>todo</a>
+        <span class="local-badge"><span aria-hidden="true"></span>Doar pe acest dispozitiv</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">SPAȚIUL TĂU, RITMUL TĂU</p>
+        <h1 id="page-title">Mai puțin în minte.<br><span>Mai mult în mișcare.</span></h1>
+        <p class="subheading">Un pas mic, apoi încă unul.</p>
+      </section>
+
+      <section class="todo-card" id="main" aria-label="Lista de sarcini">
+        <form class="entry-form" id="todo-form">
+          <label class="visually-hidden" for="todo-input">Sarcină nouă</label>
+          <span class="plus" aria-hidden="true">＋</span>
+          <input id="todo-input" name="todo" type="text" maxlength="240" placeholder="Ce ai vrea să faci?" autocomplete="off">
+          <button class="add-button" type="submit">Adaugă <span aria-hidden="true">↵</span></button>
+        </form>
+
+        <div class="list-heading">
+          <h2>Sarcinile tale</h2>
+          <span class="today-label" id="today-label"></span>
+        </div>
+        <ul class="todo-list" id="todo-list" aria-label="Sarcini"></ul>
+        <p class="empty-state" id="empty-state">Totul e în regulă aici.<br><span>Adaugă primul lucru de făcut.</span></p>
+
+        <footer class="list-footer">
+          <p><strong id="remaining-count">0</strong> rămase <span class="divider">·</span> <strong id="completed-count">0</strong> finalizate</p>
+          <button class="clear-button" id="clear-completed" type="button" hidden>Șterge finalizatele</button>
+        </footer>
+      </section>
+      <p class="footnote">Lucrurile tale rămân private și salvate local.</p>
+    </main>
+    <div class="visually-hidden" id="announcer" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
