@@ -13,6 +13,8 @@ Verificarea coordonatorului a fost făcută în browserul local pe desktop (1440
 | Browser mobil: temă și layout | TRECUT | Dark mode activ la 390 × 844, fără overflow orizontal. |
 | Browser mobil: bifare/debifare | TRECUT | Contoarele s-au actualizat corect în ambele sensuri. |
 | Curățarea datelor de test | TRECUT | Testele au eliminat intrările din `localStorage`; browserul a rămas pe ecranul inițial. |
+| GitHub Actions Pages deploy | TRECUT | Rularea Actions `46300369224` a încheiat jobul `deploy` cu succes. |
+| Verificare în browser pe site-ul live | TRECUT | `styles.css` și `app.js` s-au încărcat; tema dark, adăugarea, completarea, persistarea după refresh și ștergerea au funcționat. `localStorage` de test a fost curățat. |
 
 Notă: prima execuție a verificării a fost oprită de selectorul de test ambiguu (două checkbox-uri). Testul a fost reluat cu selectori limitați la rând; rularea corectată a trecut. Aceasta a fost o problemă a selectorului din test, nu a aplicației.
 
